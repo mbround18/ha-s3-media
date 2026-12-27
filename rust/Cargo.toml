@@ -32,7 +32,7 @@ tokio = { version = "1", features = ["full"] }
 # versions -- and Home Assistant has already moved to 3.14, so cp312/cp313
 # wheels would be skipped in favour of an sdist build that needs a Rust
 # toolchain HA does not have.
-pyo3 = { version = "0.29", features = ["extension-module", "abi3-py312"] }
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py312"] }
 
 [profile.release]
 lto = true
